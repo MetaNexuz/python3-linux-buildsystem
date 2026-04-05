@@ -1,0 +1,14 @@
+downloads:
+  busybox: "https://busybox.net/downloads/busybox-1.37.0.tar.bz2"
+  coreutils: "https://ftp.gnu.org/pub/gnu/coreutils/coreutils-9.3.tar.xz"
+  bash: "https://ftp.gnu.org/pub/gnu/bash/bash-5.2.tar.gz"
+  nano: "https://nano-editor.org/dist/v7/nano-7.2.tar.xz"
+
+paths:
+  workspace: "/home/hexzhen3x7/Development"
+  project: "metanexuz"
+  rootfs: "/home/hexzhen3x7/Development/metanexuz_workspace/rootfs"
+  downloads: "/home/hexzhen3x7/Development/metanexuz_workspace/downloads"
+  build: "/home/hexzhen3x7/Development/metanexuz_workspace/build"
+  work: "/home/hexzhen3x7/Development/metanexuz_workspace/work"
+  output: "/home/hexzhen3x7/Development/metanexuz_workspace/output"

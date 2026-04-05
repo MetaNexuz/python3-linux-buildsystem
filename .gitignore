@@ -1,0 +1,17 @@
+.env
+env
+venv
+.venv
+dist/*
+build/*
+twine/*
+*.pyc
+*.__pycache__
+ressources/*
+ressources
+.backups/*
+.venv2
+.bak
+.vscode/*
+.idea/*
+__pycache__/*

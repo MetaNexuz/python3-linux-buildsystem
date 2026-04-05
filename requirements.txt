@@ -1,0 +1,8 @@
+requests
+tqdm
+pyyaml
+pyjson
+rich
+textual-dev
+openai
+python-dotenv
